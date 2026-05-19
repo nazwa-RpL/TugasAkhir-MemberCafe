@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Topup extends Model
+{
+    protected $fillable = [
+        'member_id',
+        'points',
+        'amount',
+    ];
+
+    public function member()
+    {
+        return $this->belongsTo(Member::class);
+    }
+}
